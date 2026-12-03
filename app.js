@@ -3,6 +3,8 @@
   // Where every «اطلب الكتاب» button goes: the Whop checkout link.
   // Also baked into the HTML so the buttons work before this script runs.
   const BUY_URL = "https://whop.com/checkout/plan_CxZcaaxHhKKem";
+  // Windows has no flag emoji (it shows letters), so the country chips go text-only there.
+  if (/Windows/.test(navigator.userAgent)) document.documentElement.classList.add("no-flags");
   if (BUY_URL !== "#offer") {
     document.querySelectorAll("[data-buy]").forEach((a) => a.setAttribute("href", BUY_URL));
   }

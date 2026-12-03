@@ -58,6 +58,12 @@ h1,h2,h3,p{margin:0}
 .ss__tags{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0 0;padding:0;list-style:none}
 .ss__tags li{padding:.35rem .85rem;border:1px solid rgba(246,241,231,.2);border-radius:999px;font-size:.88rem}
 .ss__actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin-top:2rem}
+.hero-fit{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem .75rem;margin-top:1.3rem}
+.hero-fit__label{font-size:.95rem;font-weight:600;color:var(--ink)}
+.hero-fit__list{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none}
+.hero-fit__list li{display:inline-flex;align-items:center;gap:.4rem;padding:.38rem .85rem;border-radius:999px;background:rgba(246,241,231,.09);border:1px solid rgba(246,241,231,.24);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font-size:.92rem;font-weight:600;color:var(--ink)}
+.hero-fit__flag{font-size:1.05em;line-height:1}
+.no-flags .hero-fit__flag{display:none}
 
 /* hero buttons */
 .hero-buy{display:inline-flex;align-items:center;gap:.8rem;min-height:3.3rem;padding-block:.45rem;padding-inline:1.4rem .45rem;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:1.06rem;text-decoration:none;box-shadow:0 14px 34px -14px rgba(240,169,160,.6);transition:transform .22s cubic-bezier(.2,.8,.2,1)}
