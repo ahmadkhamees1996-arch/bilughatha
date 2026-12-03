@@ -128,4 +128,20 @@
   };
   toggleBar();
   window.addEventListener("scroll", toggleBar, { passive: true });
+
+  // ---- top bar gets a solid backing once the film has scrolled past ----
+  const nav = document.querySelector(".nav");
+  const film = document.querySelector(".ss");
+  let solid = false;
+  const toggleNav = () => {
+    if (!nav || !film) return;
+    const next = film.getBoundingClientRect().bottom <= nav.offsetHeight;
+    if (next !== solid) {
+      solid = next;
+      nav.dataset.solid = next ? "true" : "false";
+    }
+  };
+  toggleNav();
+  window.addEventListener("scroll", toggleNav, { passive: true });
+  window.addEventListener("resize", toggleNav);
 })();
