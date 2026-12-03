@@ -1,8 +1,8 @@
 // بلغتها sales page: scroll film, chapter buttons, page rail, mobile buy bar.
 (() => {
   // Where every «اطلب الكتاب» button goes: the Whop checkout link.
-  // Until it is set, the buttons scroll to the price block.
-  const BUY_URL = "#offer";
+  // Also baked into the HTML so the buttons work before this script runs.
+  const BUY_URL = "https://whop.com/checkout/plan_CxZcaaxHhKKem";
   if (BUY_URL !== "#offer") {
     document.querySelectorAll("[data-buy]").forEach((a) => a.setAttribute("href", BUY_URL));
   }
